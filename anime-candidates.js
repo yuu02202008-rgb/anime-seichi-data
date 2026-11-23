@@ -101,7 +101,7 @@ window.animeCandidates = [
     "titleEnglish": "The Laid-Off Cheat-Granting Mage Enjoys a Second Lease on Life",
     "startDate": "2026-10-7",
     "season": "2026 FALL",
-    "episodes": null,
+    "episodes": 12,
     "genres": [
       "Adventure",
       "Comedy",
@@ -119,9 +119,9 @@ window.animeCandidates = [
     "title": "氷の城壁 第2期",
     "titleRomaji": "Koori no Jouheki 2nd Season",
     "titleEnglish": "The Ramparts of Ice Season 2",
-    "startDate": "2026-10-1",
+    "startDate": "2026-10-2",
     "season": "2026 FALL",
-    "episodes": null,
+    "episodes": 13,
     "genres": [
       "Comedy",
       "Drama",
@@ -211,24 +211,6 @@ window.animeCandidates = [
     "color": "#e48643"
   },
   {
-    "anilistId": 185756,
-    "title": "転生貴族、鑑定スキルで成り上がる 第3期",
-    "titleRomaji": "Tensei Kizoku, Kantei Skill de Nariagaru 3rd Season",
-    "titleEnglish": "As a Reincarnated Aristocrat, I'll Use My Appraisal Skill to Rise in the World Season 3",
-    "startDate": "2026-9-27",
-    "season": "2026 FALL",
-    "episodes": null,
-    "genres": [
-      "Adventure",
-      "Fantasy"
-    ],
-    "sourceUrl": "https://anilist.co/anime/185756",
-    "dataSource": "AniList",
-    "description": "The third season of <i>Tensei Kizoku, Kantei Skill de Nariagaru</i>. <br><br> <i>Note: On September 4, 2026, it was announced that GeyeG Pictures would take over the production from studio MOTHER while keeping the same staff.</i>",
-    "coverImage": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx185756-xPCl0RyQ7fXD.jpg",
-    "color": "#d6f1c9"
-  },
-  {
     "anilistId": 206949,
     "title": "凶乱令嬢ニア・リストン",
     "titleRomaji": "Kyouran Reijou Nia Liston",
@@ -269,6 +251,24 @@ window.animeCandidates = [
     "color": "#d6bb78"
   },
   {
+    "anilistId": 185756,
+    "title": "転生貴族、鑑定スキルで成り上がる 第3期",
+    "titleRomaji": "Tensei Kizoku, Kantei Skill de Nariagaru 3rd Season",
+    "titleEnglish": "As a Reincarnated Aristocrat, I'll Use My Appraisal Skill to Rise in the World Season 3",
+    "startDate": "2026-9-27",
+    "season": "2026 FALL",
+    "episodes": 12,
+    "genres": [
+      "Adventure",
+      "Fantasy"
+    ],
+    "sourceUrl": "https://anilist.co/anime/185756",
+    "dataSource": "AniList",
+    "description": "The third season of <i>Tensei Kizoku, Kantei Skill de Nariagaru</i>. <br><br> <i>Note: On September 4, 2026, it was announced that GeyeG Pictures would take over the production from studio MOTHER while keeping the same staff.</i>",
+    "coverImage": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx185756-xPCl0RyQ7fXD.jpg",
+    "color": "#d6f1c9"
+  },
+  {
     "anilistId": 191788,
     "title": "アオアシ 第2期",
     "titleRomaji": "Aoashi 2nd Season",
@@ -284,6 +284,25 @@ window.animeCandidates = [
     "description": "Aoi Ashito’s game has now earned him a spot on the A team, but he is quickly overwhelmed by his harsh new reality. Surrounded by elite players like Kuribayashi and Akutsu, practices are just as merciless as the matches. In this U-18 Premier League of powerhouse talent, Ashito must evolve or be crushed, if he’s ever to be acknowledged. <br><br> (Source: Crunchyroll)",
     "coverImage": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx191788-XC6F24LdX6a4.jpg",
     "color": "#e4ae50"
+  },
+  {
+    "anilistId": 202250,
+    "title": "貸した魔力は【リボ払い】で強制徴収",
+    "titleRomaji": "Kashita Maryoku wa [Revo Barai] de Kyousei Choushuu",
+    "titleEnglish": "Magic Repo Man: Dumped by My Party, I’ll Cash In With a Cute Support Fairy to Become the Strongest!",
+    "startDate": "2026-10-4",
+    "season": "2026 FALL",
+    "episodes": 12,
+    "genres": [
+      "Action",
+      "Adventure",
+      "Fantasy"
+    ],
+    "sourceUrl": "https://anilist.co/anime/202250",
+    "dataSource": "AniList",
+    "description": "If there's one thing you can never have enough of in a world of RPG-style swords and sorcery, it's magic points! Whether you're fueling spells, techniques, or showing off an incredible ability, you've gotta spend those points to do real damage. But what if you run out? <br><br> Lent is part of the up-and-coming party known as the “Skypiercers,” and thanks to his unique Gift, he can loan massive amounts of magic to others. No MP? No problem with Lent around! Except, now that his companions have become formidable heroes (thanks to his skill), his usefulness is questioned. Kicked out of the group, Lent is furious…until he discovers a hidden power to his Gift. Now, with his adorably devious fairy partner, he's going to claw back every last scrap of magic from his former party—with interest!<br><br> (Source: Seven Seas Entertainment)",
+    "coverImage": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx202250-mpm2cvr92Au2.jpg",
+    "color": "#bbe45d"
   },
   {
     "anilistId": 152677,
@@ -307,25 +326,6 @@ window.animeCandidates = [
     "color": ""
   },
   {
-    "anilistId": 202250,
-    "title": "貸した魔力は【リボ払い】で強制徴収",
-    "titleRomaji": "Kashita Maryoku wa [Revo Barai] de Kyousei Choushuu",
-    "titleEnglish": "Magic Repo Man: Dumped by My Party, I’ll Cash In With a Cute Support Fairy to Become the Strongest!",
-    "startDate": "2026-10-4",
-    "season": "2026 FALL",
-    "episodes": null,
-    "genres": [
-      "Action",
-      "Adventure",
-      "Fantasy"
-    ],
-    "sourceUrl": "https://anilist.co/anime/202250",
-    "dataSource": "AniList",
-    "description": "If there's one thing you can never have enough of in a world of RPG-style swords and sorcery, it's magic points! Whether you're fueling spells, techniques, or showing off an incredible ability, you've gotta spend those points to do real damage. But what if you run out? <br><br> Lent is part of the up-and-coming party known as the “Skypiercers,” and thanks to his unique Gift, he can loan massive amounts of magic to others. No MP? No problem with Lent around! Except, now that his companions have become formidable heroes (thanks to his skill), his usefulness is questioned. Kicked out of the group, Lent is furious…until he discovers a hidden power to his Gift. Now, with his adorably devious fairy partner, he's going to claw back every last scrap of magic from his former party—with interest!<br><br> (Source: Seven Seas Entertainment)",
-    "coverImage": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx202250-mpm2cvr92Au2.jpg",
-    "color": "#bbe45d"
-  },
-  {
     "anilistId": 204011,
     "title": "PSYREN -サイレン-",
     "titleRomaji": "PSYЯEN",
@@ -343,6 +343,24 @@ window.animeCandidates = [
     "description": "One day, high schooler Ageha Yoshina picks up a mysterious “red phone card” left behind in a public telephone booth. A few days later, his childhood friend and classmate, Sakurako Amamiya—who possessed the same card—suddenly vanishes without a trace. In search of her, Ageha finds himself drawn into the rumors surrounding a nationwide string of mysterious disappearances, said to be the work of a secret organization known only as “Psyren.”<br><br> When he accesses the group, a deadly game begins—one that will change his fate forever. <br><br> (Source: PSYЯEN Official Site)",
     "coverImage": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx204011-j45RZoqYbdZK.jpg",
     "color": "#0dd6e4"
+  },
+  {
+    "anilistId": 205896,
+    "title": "信者ゼロの女神サマと始める異世界攻略",
+    "titleRomaji": "Shinja Zero no Megami-sama to Hajimeru Isekai Kouryaku",
+    "titleEnglish": "Full Clearing Another World under a Goddess with Zero Believers",
+    "startDate": "2026-10-11",
+    "season": "2026 FALL",
+    "episodes": null,
+    "genres": [
+      "Adventure",
+      "Fantasy"
+    ],
+    "sourceUrl": "https://anilist.co/anime/205896",
+    "dataSource": "AniList",
+    "description": "RPG player Makoto Takatsuki is hurled into another world with awful skills and stats. But he soon meets a goddess named Noah, who asks him to become her 1st believer in return for blessings.<br> <br> (Source: J-Novel Club)",
+    "coverImage": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx205896-ElrV8oVAsuax.jpg",
+    "color": "#5dbbe4"
   },
   {
     "anilistId": 209502,
@@ -380,24 +398,6 @@ window.animeCandidates = [
     "description": "Once dismissed as the sole ordinary student at the elite Arnold Academy of Sorcery, Ray White—secretly, the Iceblade Sorcerer—has finally earned his place. With a new school year comes a new challenge: The Magicks War, a grand competition pitting teams from rival schools against each other. But an ominous shadow looms over Ray and his friends as the other grand sorcerers plot their next moves. <br><br> (Source: Crunchyroll)",
     "coverImage": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx212503-sXBpRZr96c4e.jpg",
     "color": "#4378e4"
-  },
-  {
-    "anilistId": 205896,
-    "title": "信者ゼロの女神サマと始める異世界攻略",
-    "titleRomaji": "Shinja Zero no Megami-sama to Hajimeru Isekai Kouryaku",
-    "titleEnglish": "Full Clearing Another World under a Goddess with Zero Believers",
-    "startDate": "2026-10-11",
-    "season": "2026 FALL",
-    "episodes": null,
-    "genres": [
-      "Adventure",
-      "Fantasy"
-    ],
-    "sourceUrl": "https://anilist.co/anime/205896",
-    "dataSource": "AniList",
-    "description": "RPG player Makoto Takatsuki is hurled into another world with awful skills and stats. But he soon meets a goddess named Noah, who asks him to become her 1st believer in return for blessings.<br> <br> (Source: J-Novel Club)",
-    "coverImage": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx205896-ElrV8oVAsuax.jpg",
-    "color": "#5dbbe4"
   },
   {
     "anilistId": 211778,
