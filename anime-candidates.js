@@ -76,25 +76,6 @@ window.animeCandidates = [
     "color": "#5dbbe4"
   },
   {
-    "anilistId": 189123,
-    "title": "アオのハコ Season２",
-    "titleRomaji": "Ao no Hako Season 2",
-    "titleEnglish": "Blue Box Season 2",
-    "startDate": "2026-10-4",
-    "season": "2026 FALL",
-    "episodes": 12,
-    "genres": [
-      "Romance",
-      "Slice of Life",
-      "Sports"
-    ],
-    "sourceUrl": "https://anilist.co/anime/189123",
-    "dataSource": "AniList",
-    "description": "The second season of <i>Ao no Hako</i>.<br><br> As Taiki and Chinatsu navigate their evolving feelings, a fractured friendship from the past and fierce competition cloud the road to nationals.<br><br> (Source: Netflix, edited)",
-    "coverImage": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx189123-0secXELIhkIW.jpg",
-    "color": "#e4ae50"
-  },
-  {
     "anilistId": 207329,
     "title": "追放されたチート付与魔術師は気ままなセカンドライフを謳歌する。　～俺は武器だけじゃなく、あらゆるものに『強化ポイント』を付与できるし、俺の意思でいつでも効果を解除できるけど、残った人たち大丈夫？～",
     "titleRomaji": "Tsuihou Sareta Cheat Fuyo Majutsushi wa Kimama na Second Life wo Ouka Suru.: Ore wa Buki dake ja Naku, Arayuru Mono ni \"Kyouka Point\" wo Fuyo Dekiru shi, Ore no Ishi de Itsudemo Kouka wo Kaijo Dekiru kedo, Nokotta Hitotachi Daijoubu?",
@@ -113,6 +94,25 @@ window.animeCandidates = [
     "description": "Rein, an enchanter, is suddenly expelled from his guild one day. But instead of despairing, he declares, “Now I can do anything!” and begins reclaiming the massive number of enhancement points he once poured into his guildmates’ gear, setting off on a brand-new path as an adventurer.<br><br> Gathering around him are people carrying wounds that don’t fade easily: a genius adventurer who shut her heart after her party was slaughtered, a warrior who lost her family, and an assassin raised from childhood to kill. Yet Rein never rejects their pasts or their scars—he accepts them all with bright, straightforward warmth.<br><br> The stage is a unique fantasy world where Uzis, slingshots, and even yakuza exist side by side. But in this world, the more people rely on convenient technology, the more their magic weakens, and adventurers grow fragile.<br><br> Intelligent, vicious monsters roam freely, while in the underworld, outlaws bare their greed and ambition as schemes and betrayals intertwine. In a world where ideals and justice are easily crushed, adventurers fight on with nothing but their magic and their convictions.<br><br> This is the story of those who have lost their place in the world finding a new way to live. Rein and his companions’ wild, free-spirited second life begins now! <br><br>(Source: The Laid-Off Cheat-Granting Mage Enjoys a Second Lease on Life Site)",
     "coverImage": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/b207329-6VPeZIDfF4Sr.png",
     "color": "#f1e4c9"
+  },
+  {
+    "anilistId": 189123,
+    "title": "アオのハコ Season２",
+    "titleRomaji": "Ao no Hako Season 2",
+    "titleEnglish": "Blue Box Season 2",
+    "startDate": "2026-10-4",
+    "season": "2026 FALL",
+    "episodes": 12,
+    "genres": [
+      "Romance",
+      "Slice of Life",
+      "Sports"
+    ],
+    "sourceUrl": "https://anilist.co/anime/189123",
+    "dataSource": "AniList",
+    "description": "The second season of <i>Ao no Hako</i>.<br><br> As Taiki and Chinatsu navigate their evolving feelings, a fractured friendship from the past and fierce competition cloud the road to nationals.<br><br> (Source: Netflix, edited)",
+    "coverImage": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx189123-0secXELIhkIW.jpg",
+    "color": "#e4ae50"
   },
   {
     "anilistId": 213805,
@@ -192,6 +192,24 @@ window.animeCandidates = [
     "color": "#aed6e4"
   },
   {
+    "anilistId": 206949,
+    "title": "凶乱令嬢ニア・リストン",
+    "titleRomaji": "Kyouran Reijou Nia Liston",
+    "titleEnglish": "Nia Liston: The Merciless Maiden",
+    "startDate": "2026-10-6",
+    "season": "2026 FALL",
+    "episodes": 25,
+    "genres": [
+      "Action",
+      "Fantasy"
+    ],
+    "sourceUrl": "https://anilist.co/anime/206949",
+    "dataSource": "AniList",
+    "description": "A great hero lies undefeated on her deathbed, regretting that she never found a foe who could take her down. She never intended to meet her fate anywhere other than on the battlefield, and her peaceful demise has her wishing desperately that things could have been different... But when she suddenly comes to in the body of the young, frail Nia Liston, she’s got an all-new fight ahead of her. Nia is a sickly child, meaning she has a long way to go before she’s in fighting form. Now that she’s been given a second shot at life, however, she’s determined to get what she wants. She’s going to live—and die—for battle this time! Make way for the Merciless Maiden!<br> <br> (Source: J-Novel Club)",
+    "coverImage": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx206949-4HYI3YuP0eLI.png",
+    "color": "#f15dbb"
+  },
+  {
     "anilistId": 206814,
     "title": "ドラゴンボール超 ビルス",
     "titleRomaji": "Dragon Ball Super: Beerus",
@@ -209,24 +227,6 @@ window.animeCandidates = [
     "description": "Several years have passed since the fierce battle against Majin Buu, and Earth has finally regained a brief moment of peace. At the same time, Beerus, the God of Destruction, awakens from his long, deep sleep.<br> Even Kai and Supreme Kai, aware of Beerus's overwhelming power to destroy entire planets, watch his awakening with great fear… Meanwhile, Beerus hears rumors of a Saiyan who defeated Frieza—and suddenly appears before Goku.<br> Targeted by Beerus, the strongest being in the universe, Earth is in grave danger. Thus begins an earth-shattering cosmic battle between the God of Destruction and Goku and his alliesa—a conflict that will shake the entire universe. <br><br> (Source: Official Site) <br><br> <i>Note: “Enhanced” edition of Dragon Ball Super, featuring a large volume of newly added and redrawn cuts, a reconstructed narrative, and updated visuals for a more immersive and faithful representation of Akira Toriyama’s original manga.</i>",
     "coverImage": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx206814-PVVzRbf1IQpe.jpg",
     "color": "#e48643"
-  },
-  {
-    "anilistId": 206949,
-    "title": "凶乱令嬢ニア・リストン",
-    "titleRomaji": "Kyouran Reijou Nia Liston",
-    "titleEnglish": "Nia Liston: The Merciless Maiden",
-    "startDate": "2026-10-6",
-    "season": "2026 FALL",
-    "episodes": 25,
-    "genres": [
-      "Action",
-      "Fantasy"
-    ],
-    "sourceUrl": "https://anilist.co/anime/206949",
-    "dataSource": "AniList",
-    "description": "A great hero lies undefeated on her deathbed, regretting that she never found a foe who could take her down. She never intended to meet her fate anywhere other than on the battlefield, and her peaceful demise has her wishing desperately that things could have been different... But when she suddenly comes to in the body of the young, frail Nia Liston, she’s got an all-new fight ahead of her. Nia is a sickly child, meaning she has a long way to go before she’s in fighting form. Now that she’s been given a second shot at life, however, she’s determined to get what she wants. She’s going to live—and die—for battle this time! Make way for the Merciless Maiden!<br> <br> (Source: J-Novel Club)",
-    "coverImage": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx206949-4HYI3YuP0eLI.png",
-    "color": "#f15dbb"
   },
   {
     "anilistId": 186541,
@@ -307,7 +307,7 @@ window.animeCandidates = [
   {
     "anilistId": 152677,
     "title": "探偵はもう、死んでいる。Season2",
-    "titleRomaji": "Tantei wa mou, Shindeiru. Season 2",
+    "titleRomaji": "Tantei wa Mou, Shindeiru. Season 2",
     "titleEnglish": "The Detective Is Already Dead Season 2",
     "startDate": "2026-10-7",
     "season": "2026 FALL",
@@ -324,6 +324,24 @@ window.animeCandidates = [
     "description": "After thwarting a hijacking with beautiful, silver-haired detective Siesta, Kimihiko leads a life of globe-trotting and crime-solving—until Siesta dies. A year later, a new case will open old wounds as it threads murder, conspiracy, and his dead partner! <br><br> (Source: Crunchyroll)",
     "coverImage": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx152677-gtJbgjE94lCN.png",
     "color": ""
+  },
+  {
+    "anilistId": 205896,
+    "title": "信者ゼロの女神サマと始める異世界攻略",
+    "titleRomaji": "Shinja Zero no Megami-sama to Hajimeru Isekai Kouryaku",
+    "titleEnglish": "Full Clearing Another World under a Goddess with Zero Believers",
+    "startDate": "2026-10-11",
+    "season": "2026 FALL",
+    "episodes": null,
+    "genres": [
+      "Adventure",
+      "Fantasy"
+    ],
+    "sourceUrl": "https://anilist.co/anime/205896",
+    "dataSource": "AniList",
+    "description": "RPG player Makoto Takatsuki is hurled into another world with awful skills and stats. But he soon meets a goddess named Noah, who asks him to become her 1st believer in return for blessings.<br> <br> (Source: J-Novel Club)",
+    "coverImage": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx205896-ElrV8oVAsuax.jpg",
+    "color": "#5dbbe4"
   },
   {
     "anilistId": 204011,
@@ -343,24 +361,6 @@ window.animeCandidates = [
     "description": "One day, high schooler Ageha Yoshina picks up a mysterious “red phone card” left behind in a public telephone booth. A few days later, his childhood friend and classmate, Sakurako Amamiya—who possessed the same card—suddenly vanishes without a trace. In search of her, Ageha finds himself drawn into the rumors surrounding a nationwide string of mysterious disappearances, said to be the work of a secret organization known only as “Psyren.”<br><br> When he accesses the group, a deadly game begins—one that will change his fate forever. <br><br> (Source: PSYЯEN Official Site)",
     "coverImage": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx204011-j45RZoqYbdZK.jpg",
     "color": "#0dd6e4"
-  },
-  {
-    "anilistId": 205896,
-    "title": "信者ゼロの女神サマと始める異世界攻略",
-    "titleRomaji": "Shinja Zero no Megami-sama to Hajimeru Isekai Kouryaku",
-    "titleEnglish": "Full Clearing Another World under a Goddess with Zero Believers",
-    "startDate": "2026-10-11",
-    "season": "2026 FALL",
-    "episodes": null,
-    "genres": [
-      "Adventure",
-      "Fantasy"
-    ],
-    "sourceUrl": "https://anilist.co/anime/205896",
-    "dataSource": "AniList",
-    "description": "RPG player Makoto Takatsuki is hurled into another world with awful skills and stats. But he soon meets a goddess named Noah, who asks him to become her 1st believer in return for blessings.<br> <br> (Source: J-Novel Club)",
-    "coverImage": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx205896-ElrV8oVAsuax.jpg",
-    "color": "#5dbbe4"
   },
   {
     "anilistId": 209502,
