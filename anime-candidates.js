@@ -28,8 +28,6 @@ window.animeCandidates = [
     "episodes": null,
     "genres": [
       "Action",
-      "Adventure",
-      "Comedy",
       "Fantasy"
     ],
     "sourceUrl": "https://anilist.co/anime/195604",
@@ -161,7 +159,7 @@ window.animeCandidates = [
     "titleEnglish": "A Returner's Magic Should be Special Season 2",
     "startDate": "2026-10-8",
     "season": "2026 FALL",
-    "episodes": null,
+    "episodes": 12,
     "genres": [
       "Action",
       "Adventure",
@@ -210,25 +208,6 @@ window.animeCandidates = [
     "color": "#f15dbb"
   },
   {
-    "anilistId": 206814,
-    "title": "ドラゴンボール超 ビルス",
-    "titleRomaji": "Dragon Ball Super: Beerus",
-    "titleEnglish": "Dragon Ball Super: Beerus",
-    "startDate": "2026-10-11",
-    "season": "2026 FALL",
-    "episodes": null,
-    "genres": [
-      "Action",
-      "Adventure",
-      "Sci-Fi"
-    ],
-    "sourceUrl": "https://anilist.co/anime/206814",
-    "dataSource": "AniList",
-    "description": "Several years have passed since the fierce battle against Majin Buu, and Earth has finally regained a brief moment of peace. At the same time, Beerus, the God of Destruction, awakens from his long, deep sleep.<br> Even Kai and Supreme Kai, aware of Beerus's overwhelming power to destroy entire planets, watch his awakening with great fear… Meanwhile, Beerus hears rumors of a Saiyan who defeated Frieza—and suddenly appears before Goku.<br> Targeted by Beerus, the strongest being in the universe, Earth is in grave danger. Thus begins an earth-shattering cosmic battle between the God of Destruction and Goku and his alliesa—a conflict that will shake the entire universe. <br><br> (Source: Official Site) <br><br> <i>Note: “Enhanced” edition of Dragon Ball Super, featuring a large volume of newly added and redrawn cuts, a reconstructed narrative, and updated visuals for a more immersive and faithful representation of Akira Toriyama’s original manga.</i>",
-    "coverImage": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx206814-PVVzRbf1IQpe.jpg",
-    "color": "#e48643"
-  },
-  {
     "anilistId": 186541,
     "title": "目覚めたら最強装備と宇宙船持ちだったので、一戸建て目指して傭兵として自由に生きたい",
     "titleRomaji": "Mezametara Saikyou Soubi to Uchuusen-mochi datta node, Ikkodate Mezashite Youhei to shite Jiyuu ni Ikitai",
@@ -251,6 +230,25 @@ window.animeCandidates = [
     "color": "#d6bb78"
   },
   {
+    "anilistId": 206814,
+    "title": "ドラゴンボール超 ビルス",
+    "titleRomaji": "Dragon Ball Super: Beerus",
+    "titleEnglish": "Dragon Ball Super: Beerus",
+    "startDate": "2026-10-11",
+    "season": "2026 FALL",
+    "episodes": null,
+    "genres": [
+      "Action",
+      "Adventure",
+      "Sci-Fi"
+    ],
+    "sourceUrl": "https://anilist.co/anime/206814",
+    "dataSource": "AniList",
+    "description": "Several years have passed since the fierce battle against Majin Buu, and Earth has finally regained a brief moment of peace. At the same time, Beerus, the God of Destruction, awakens from his long, deep sleep.<br> Even Kai and Supreme Kai, aware of Beerus's overwhelming power to destroy entire planets, watch his awakening with great fear… Meanwhile, Beerus hears rumors of a Saiyan who defeated Frieza—and suddenly appears before Goku.<br> Targeted by Beerus, the strongest being in the universe, Earth is in grave danger. Thus begins an earth-shattering cosmic battle between the God of Destruction and Goku and his alliesa—a conflict that will shake the entire universe. <br><br> (Source: Official Site) <br><br> <i>Note: “Enhanced” edition of Dragon Ball Super, featuring a large volume of newly added and redrawn cuts, a reconstructed narrative, and updated visuals for a more immersive and faithful representation of Akira Toriyama’s original manga.</i>",
+    "coverImage": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx206814-PVVzRbf1IQpe.jpg",
+    "color": "#e48643"
+  },
+  {
     "anilistId": 185756,
     "title": "転生貴族、鑑定スキルで成り上がる 第3期",
     "titleRomaji": "Tensei Kizoku, Kantei Skill de Nariagaru 3rd Season",
@@ -267,23 +265,6 @@ window.animeCandidates = [
     "description": "The third season of <i>Tensei Kizoku, Kantei Skill de Nariagaru</i>. <br><br> <i>Note: On September 4, 2026, it was announced that GeyeG Pictures would take over the production from studio MOTHER while keeping the same staff.</i>",
     "coverImage": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx185756-xPCl0RyQ7fXD.jpg",
     "color": "#d6f1c9"
-  },
-  {
-    "anilistId": 191788,
-    "title": "アオアシ 第2期",
-    "titleRomaji": "Aoashi 2nd Season",
-    "titleEnglish": "Aoashi Season 2",
-    "startDate": "2026-10-4",
-    "season": "2026 FALL",
-    "episodes": 24,
-    "genres": [
-      "Sports"
-    ],
-    "sourceUrl": "https://anilist.co/anime/191788",
-    "dataSource": "AniList",
-    "description": "Aoi Ashito’s game has now earned him a spot on the A team, but he is quickly overwhelmed by his harsh new reality. Surrounded by elite players like Kuribayashi and Akutsu, practices are just as merciless as the matches. In this U-18 Premier League of powerhouse talent, Ashito must evolve or be crushed, if he’s ever to be acknowledged. <br><br> (Source: Crunchyroll)",
-    "coverImage": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx191788-XC6F24LdX6a4.jpg",
-    "color": "#e4ae50"
   },
   {
     "anilistId": 202250,
@@ -303,6 +284,23 @@ window.animeCandidates = [
     "description": "If there's one thing you can never have enough of in a world of RPG-style swords and sorcery, it's magic points! Whether you're fueling spells, techniques, or showing off an incredible ability, you've gotta spend those points to do real damage. But what if you run out? <br><br> Lent is part of the up-and-coming party known as the “Skypiercers,” and thanks to his unique Gift, he can loan massive amounts of magic to others. No MP? No problem with Lent around! Except, now that his companions have become formidable heroes (thanks to his skill), his usefulness is questioned. Kicked out of the group, Lent is furious…until he discovers a hidden power to his Gift. Now, with his adorably devious fairy partner, he's going to claw back every last scrap of magic from his former party—with interest!<br><br> (Source: Seven Seas Entertainment)",
     "coverImage": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx202250-mpm2cvr92Au2.jpg",
     "color": "#bbe45d"
+  },
+  {
+    "anilistId": 191788,
+    "title": "アオアシ 第2期",
+    "titleRomaji": "Aoashi 2nd Season",
+    "titleEnglish": "Aoashi Season 2",
+    "startDate": "2026-10-4",
+    "season": "2026 FALL",
+    "episodes": 24,
+    "genres": [
+      "Sports"
+    ],
+    "sourceUrl": "https://anilist.co/anime/191788",
+    "dataSource": "AniList",
+    "description": "Aoi Ashito’s game has now earned him a spot on the A team, but he is quickly overwhelmed by his harsh new reality. Surrounded by elite players like Kuribayashi and Akutsu, practices are just as merciless as the matches. In this U-18 Premier League of powerhouse talent, Ashito must evolve or be crushed, if he’s ever to be acknowledged. <br><br> (Source: Crunchyroll)",
+    "coverImage": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx191788-XC6F24LdX6a4.jpg",
+    "color": "#e4ae50"
   },
   {
     "anilistId": 152677,
@@ -344,25 +342,6 @@ window.animeCandidates = [
     "color": "#5dbbe4"
   },
   {
-    "anilistId": 204011,
-    "title": "PSYREN -サイレン-",
-    "titleRomaji": "PSYЯEN",
-    "titleEnglish": "PSYREN",
-    "startDate": "2026-10-5",
-    "season": "2026 FALL",
-    "episodes": null,
-    "genres": [
-      "Action",
-      "Adventure",
-      "Sci-Fi"
-    ],
-    "sourceUrl": "https://anilist.co/anime/204011",
-    "dataSource": "AniList",
-    "description": "One day, high schooler Ageha Yoshina picks up a mysterious “red phone card” left behind in a public telephone booth. A few days later, his childhood friend and classmate, Sakurako Amamiya—who possessed the same card—suddenly vanishes without a trace. In search of her, Ageha finds himself drawn into the rumors surrounding a nationwide string of mysterious disappearances, said to be the work of a secret organization known only as “Psyren.”<br><br> When he accesses the group, a deadly game begins—one that will change his fate forever. <br><br> (Source: PSYЯEN Official Site)",
-    "coverImage": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx204011-j45RZoqYbdZK.jpg",
-    "color": "#0dd6e4"
-  },
-  {
     "anilistId": 209502,
     "title": "塩対応の佐藤さんが俺にだけ甘い",
     "titleRomaji": "Shiotaiou no Satou-san ga Ore ni dake Amai",
@@ -379,25 +358,6 @@ window.animeCandidates = [
     "description": "Sato-san is the unattainable flower of the class. She is always cold and curt with classmates, but only I know she's actually very cute when she smiles, even if she's not much of a photographer. <br><br> Oshio-kun is friendly and lively, but only I know he works at his family's cafe after school. He does a great job with the cafe's SNS account, and his mischievous smile makes my heart skip a beat! <br><br> Innocent and sweet, but sometimes frustrating, this is a 120%-pure fluffy story about two people falling in love for the first time.",
     "coverImage": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx209502-C81oN8M4Smlo.jpg",
     "color": "#f1bb50"
-  },
-  {
-    "anilistId": 212503,
-    "title": "冰剣の魔術師が世界を統べるⅡ",
-    "titleRomaji": "Hyouken no Majutsushi ga Sekai wo Suberu II",
-    "titleEnglish": "The Iceblade Sorcerer Shall Rule the World II",
-    "startDate": "2026-10-9",
-    "season": "2026 FALL",
-    "episodes": null,
-    "genres": [
-      "Action",
-      "Adventure",
-      "Fantasy"
-    ],
-    "sourceUrl": "https://anilist.co/anime/212503",
-    "dataSource": "AniList",
-    "description": "Once dismissed as the sole ordinary student at the elite Arnold Academy of Sorcery, Ray White—secretly, the Iceblade Sorcerer—has finally earned his place. With a new school year comes a new challenge: The Magicks War, a grand competition pitting teams from rival schools against each other. But an ominous shadow looms over Ray and his friends as the other grand sorcerers plot their next moves. <br><br> (Source: Crunchyroll)",
-    "coverImage": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx212503-sXBpRZr96c4e.jpg",
-    "color": "#4378e4"
   },
   {
     "anilistId": 211778,
@@ -417,6 +377,44 @@ window.animeCandidates = [
     "description": "After using her SSS-Rank skill, Internet, to crush her former family’s ambitions, Lorna is free to travel the world. Her next stop is the port town of Aquas, where she hopes to see the sights and chow down on some fresh seafood. But when she arrives, the place is on the brink of destruction thanks to a certain Weekly Quest… Good thing Lorna has the gods on her side! <br><br> (Source: Crunchyroll)",
     "coverImage": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx211778-0MXK5HqVFBYH.jpg",
     "color": "#5dbbf1"
+  },
+  {
+    "anilistId": 204011,
+    "title": "PSYREN -サイレン-",
+    "titleRomaji": "PSYЯEN",
+    "titleEnglish": "PSYREN",
+    "startDate": "2026-10-5",
+    "season": "2026 FALL",
+    "episodes": null,
+    "genres": [
+      "Action",
+      "Adventure",
+      "Sci-Fi"
+    ],
+    "sourceUrl": "https://anilist.co/anime/204011",
+    "dataSource": "AniList",
+    "description": "One day, high schooler Ageha Yoshina picks up a mysterious “red phone card” left behind in a public telephone booth. A few days later, his childhood friend and classmate, Sakurako Amamiya—who possessed the same card—suddenly vanishes without a trace. In search of her, Ageha finds himself drawn into the rumors surrounding a nationwide string of mysterious disappearances, said to be the work of a secret organization known only as “Psyren.”<br><br> When he accesses the group, a deadly game begins—one that will change his fate forever. <br><br> (Source: PSYЯEN Official Site)",
+    "coverImage": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx204011-j45RZoqYbdZK.jpg",
+    "color": "#0dd6e4"
+  },
+  {
+    "anilistId": 212503,
+    "title": "冰剣の魔術師が世界を統べるⅡ",
+    "titleRomaji": "Hyouken no Majutsushi ga Sekai wo Suberu II",
+    "titleEnglish": "The Iceblade Sorcerer Shall Rule the World II",
+    "startDate": "2026-10-9",
+    "season": "2026 FALL",
+    "episodes": null,
+    "genres": [
+      "Action",
+      "Adventure",
+      "Fantasy"
+    ],
+    "sourceUrl": "https://anilist.co/anime/212503",
+    "dataSource": "AniList",
+    "description": "Once dismissed as the sole ordinary student at the elite Arnold Academy of Sorcery, Ray White—secretly, the Iceblade Sorcerer—has finally earned his place. With a new school year comes a new challenge: The Magicks War, a grand competition pitting teams from rival schools against each other. But an ominous shadow looms over Ray and his friends as the other grand sorcerers plot their next moves. <br><br> (Source: Crunchyroll)",
+    "coverImage": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx212503-sXBpRZr96c4e.jpg",
+    "color": "#4378e4"
   },
   {
     "anilistId": 204650,
