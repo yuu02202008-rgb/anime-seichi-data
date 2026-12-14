@@ -153,6 +153,24 @@ window.animeCandidates = [
     "color": "#c99350"
   },
   {
+    "anilistId": 207191,
+    "title": "どうも、好きな人に惚れ薬を依頼された魔女です。",
+    "titleRomaji": "Doumo, Suki na Hito ni Horegusuri wo Irai Sareta Majo desu.",
+    "titleEnglish": "Hello, I am a Witch and my Crush Wants me to Make a Love Potion!",
+    "startDate": "2026-10-5",
+    "season": "2026 FALL",
+    "episodes": 12,
+    "genres": [
+      "Fantasy",
+      "Romance"
+    ],
+    "sourceUrl": "https://anilist.co/anime/207191",
+    "dataSource": "AniList",
+    "description": "<b>“Make me a love potion.”</b> <br><br> And with that single sentence, the Good Witch of the Lake’s secret crush on the dashing Sir Harij ends in heartbreak. Still, when he promises to help her gather the ingredients, Rose is thrilled at the chance to gaze upon a man she’d normally never get to interact with. She learns to brace her pounding heart for their usual stilted conversations…but what is she to do when he inexplicably shows up at her doorstep with bread and a jar of apple butter? <br><br> (Source: Yen Press)",
+    "coverImage": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx207191-VgkIzfH92WoZ.jpg",
+    "color": "#aed6e4"
+  },
+  {
     "anilistId": 172192,
     "title": "帰還者の魔法は特別です 第2期",
     "titleRomaji": "Kikansha no Mahou wa Tokubetsu desu 2nd Season",
@@ -170,24 +188,6 @@ window.animeCandidates = [
     "description": "In a land dominated by the formidable Shadow Worlds, most of humanity has been destroyed. To rescue their planet from impending doom, six brave heroes fight a perilous battle…and fail. But there’s a glimpse of hope when Desir, one of the last mages, is suddenly sent back in time 13 years! Now armed with knowledge of the grim future, can he alter the course of history and save the world? <br><br> (Source: Crunchyroll)",
     "coverImage": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx172192-W7P5xEUaxF3y.jpg",
     "color": "#f19328"
-  },
-  {
-    "anilistId": 207191,
-    "title": "どうも、好きな人に惚れ薬を依頼された魔女です。",
-    "titleRomaji": "Doumo, Suki na Hito ni Horegusuri wo Irai Sareta Majo desu.",
-    "titleEnglish": "Hello, I am a Witch and my Crush Wants me to Make a Love Potion!",
-    "startDate": "2026-10-5",
-    "season": "2026 FALL",
-    "episodes": 12,
-    "genres": [
-      "Fantasy",
-      "Romance"
-    ],
-    "sourceUrl": "https://anilist.co/anime/207191",
-    "dataSource": "AniList",
-    "description": "<b>“Make me a love potion.”</b> <br><br> And with that single sentence, the Good Witch of the Lake’s secret crush on the dashing Sir Harij ends in heartbreak. Still, when he promises to help her gather the ingredients, Rose is thrilled at the chance to gaze upon a man she’d normally never get to interact with. She learns to brace her pounding heart for their usual stilted conversations…but what is she to do when he inexplicably shows up at her doorstep with bread and a jar of apple butter? <br><br> (Source: Yen Press)",
-    "coverImage": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx207191-VgkIzfH92WoZ.jpg",
-    "color": "#aed6e4"
   },
   {
     "anilistId": 206949,
@@ -253,7 +253,7 @@ window.animeCandidates = [
     "title": "転生貴族、鑑定スキルで成り上がる 第3期",
     "titleRomaji": "Tensei Kizoku, Kantei Skill de Nariagaru 3rd Season",
     "titleEnglish": "As a Reincarnated Aristocrat, I'll Use My Appraisal Skill to Rise in the World Season 3",
-    "startDate": "2026-9-27",
+    "startDate": "2026-9-28",
     "season": "2026 FALL",
     "episodes": 12,
     "genres": [
@@ -303,6 +303,24 @@ window.animeCandidates = [
     "color": "#e4ae50"
   },
   {
+    "anilistId": 205896,
+    "title": "信者ゼロの女神サマと始める異世界攻略",
+    "titleRomaji": "Shinja Zero no Megami-sama to Hajimeru Isekai Kouryaku",
+    "titleEnglish": "Full Clearing Another World under a Goddess with Zero Believers",
+    "startDate": "2026-10-11",
+    "season": "2026 FALL",
+    "episodes": null,
+    "genres": [
+      "Adventure",
+      "Fantasy"
+    ],
+    "sourceUrl": "https://anilist.co/anime/205896",
+    "dataSource": "AniList",
+    "description": "RPG player Makoto Takatsuki is hurled into another world with awful skills and stats. But he soon meets a goddess named Noah, who asks him to become her 1st believer in return for blessings.<br> <br> (Source: J-Novel Club)",
+    "coverImage": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx205896-ElrV8oVAsuax.jpg",
+    "color": "#5dbbe4"
+  },
+  {
     "anilistId": 152677,
     "title": "探偵はもう、死んでいる。Season2",
     "titleRomaji": "Tantei wa Mou, Shindeiru. Season 2",
@@ -322,24 +340,6 @@ window.animeCandidates = [
     "description": "After thwarting a hijacking with beautiful, silver-haired detective Siesta, Kimihiko leads a life of globe-trotting and crime-solving—until Siesta dies. A year later, a new case will open old wounds as it threads murder, conspiracy, and his dead partner! <br><br> (Source: Crunchyroll)",
     "coverImage": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx152677-gtJbgjE94lCN.png",
     "color": ""
-  },
-  {
-    "anilistId": 205896,
-    "title": "信者ゼロの女神サマと始める異世界攻略",
-    "titleRomaji": "Shinja Zero no Megami-sama to Hajimeru Isekai Kouryaku",
-    "titleEnglish": "Full Clearing Another World under a Goddess with Zero Believers",
-    "startDate": "2026-10-11",
-    "season": "2026 FALL",
-    "episodes": null,
-    "genres": [
-      "Adventure",
-      "Fantasy"
-    ],
-    "sourceUrl": "https://anilist.co/anime/205896",
-    "dataSource": "AniList",
-    "description": "RPG player Makoto Takatsuki is hurled into another world with awful skills and stats. But he soon meets a goddess named Noah, who asks him to become her 1st believer in return for blessings.<br> <br> (Source: J-Novel Club)",
-    "coverImage": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx205896-ElrV8oVAsuax.jpg",
-    "color": "#5dbbe4"
   },
   {
     "anilistId": 209502,
