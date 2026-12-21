@@ -25,7 +25,7 @@ window.animeCandidates = [
     "titleEnglish": "Black Clover Season 2",
     "startDate": "2026-10-3",
     "season": "2026 FALL",
-    "episodes": null,
+    "episodes": 13,
     "genres": [
       "Action",
       "Fantasy"
@@ -292,7 +292,7 @@ window.animeCandidates = [
     "titleEnglish": "Aoashi Season 2",
     "startDate": "2026-10-4",
     "season": "2026 FALL",
-    "episodes": 24,
+    "episodes": 12,
     "genres": [
       "Sports"
     ],
@@ -342,24 +342,6 @@ window.animeCandidates = [
     "color": ""
   },
   {
-    "anilistId": 209502,
-    "title": "塩対応の佐藤さんが俺にだけ甘い",
-    "titleRomaji": "Shiotaiou no Satou-san ga Ore ni dake Amai",
-    "titleEnglish": "The Cold Sato-san is Only Sweet to Me",
-    "startDate": "2026-10-6",
-    "season": "2026 FALL",
-    "episodes": 12,
-    "genres": [
-      "Comedy",
-      "Romance"
-    ],
-    "sourceUrl": "https://anilist.co/anime/209502",
-    "dataSource": "AniList",
-    "description": "Sato-san is the unattainable flower of the class. She is always cold and curt with classmates, but only I know she's actually very cute when she smiles, even if she's not much of a photographer. <br><br> Oshio-kun is friendly and lively, but only I know he works at his family's cafe after school. He does a great job with the cafe's SNS account, and his mischievous smile makes my heart skip a beat! <br><br> Innocent and sweet, but sometimes frustrating, this is a 120%-pure fluffy story about two people falling in love for the first time.",
-    "coverImage": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx209502-C81oN8M4Smlo.jpg",
-    "color": "#f1bb50"
-  },
-  {
     "anilistId": 211778,
     "title": "世界最強の魔女、始めました",
     "titleRomaji": "Sekai Saikyou no Majo, Hajimemashita",
@@ -377,6 +359,24 @@ window.animeCandidates = [
     "description": "After using her SSS-Rank skill, Internet, to crush her former family’s ambitions, Lorna is free to travel the world. Her next stop is the port town of Aquas, where she hopes to see the sights and chow down on some fresh seafood. But when she arrives, the place is on the brink of destruction thanks to a certain Weekly Quest… Good thing Lorna has the gods on her side! <br><br> (Source: Crunchyroll)",
     "coverImage": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx211778-0MXK5HqVFBYH.jpg",
     "color": "#5dbbf1"
+  },
+  {
+    "anilistId": 209502,
+    "title": "塩対応の佐藤さんが俺にだけ甘い",
+    "titleRomaji": "Shiotaiou no Satou-san ga Ore ni dake Amai",
+    "titleEnglish": "The Cold Sato-san is Only Sweet to Me",
+    "startDate": "2026-10-6",
+    "season": "2026 FALL",
+    "episodes": 12,
+    "genres": [
+      "Comedy",
+      "Romance"
+    ],
+    "sourceUrl": "https://anilist.co/anime/209502",
+    "dataSource": "AniList",
+    "description": "Sato-san is the unattainable flower of the class. She is always cold and curt with classmates, but only I know she's actually very cute when she smiles, even if she's not much of a photographer. <br><br> Oshio-kun is friendly and lively, but only I know he works at his family's cafe after school. He does a great job with the cafe's SNS account, and his mischievous smile makes my heart skip a beat! <br><br> Innocent and sweet, but sometimes frustrating, this is a 120%-pure fluffy story about two people falling in love for the first time.",
+    "coverImage": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx209502-C81oN8M4Smlo.jpg",
+    "color": "#f1bb50"
   },
   {
     "anilistId": 204011,
@@ -404,7 +404,7 @@ window.animeCandidates = [
     "titleEnglish": "The Iceblade Sorcerer Shall Rule the World II",
     "startDate": "2026-10-9",
     "season": "2026 FALL",
-    "episodes": null,
+    "episodes": 12,
     "genres": [
       "Action",
       "Adventure",
