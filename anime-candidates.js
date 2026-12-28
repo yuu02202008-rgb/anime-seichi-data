@@ -230,6 +230,24 @@ window.animeCandidates = [
     "color": "#d6bb78"
   },
   {
+    "anilistId": 185756,
+    "title": "転生貴族、鑑定スキルで成り上がる 第3期",
+    "titleRomaji": "Tensei Kizoku, Kantei Skill de Nariagaru 3rd Season",
+    "titleEnglish": "As a Reincarnated Aristocrat, I'll Use My Appraisal Skill to Rise in the World Season 3",
+    "startDate": "2026-9-28",
+    "season": "2026 FALL",
+    "episodes": 12,
+    "genres": [
+      "Adventure",
+      "Fantasy"
+    ],
+    "sourceUrl": "https://anilist.co/anime/185756",
+    "dataSource": "AniList",
+    "description": "The third season of <i>Tensei Kizoku, Kantei Skill de Nariagaru</i>. <br><br> <i>Note: On September 4, 2026, it was announced that GeyeG Pictures would take over the production from studio MOTHER while keeping the same staff.</i>",
+    "coverImage": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx185756-xPCl0RyQ7fXD.jpg",
+    "color": "#d6f1c9"
+  },
+  {
     "anilistId": 206814,
     "title": "ドラゴンボール超 ビルス",
     "titleRomaji": "Dragon Ball Super: Beerus",
@@ -247,24 +265,6 @@ window.animeCandidates = [
     "description": "Several years have passed since the fierce battle against Majin Buu, and Earth has finally regained a brief moment of peace. At the same time, Beerus, the God of Destruction, awakens from his long, deep sleep.<br> Even Kai and Supreme Kai, aware of Beerus's overwhelming power to destroy entire planets, watch his awakening with great fear… Meanwhile, Beerus hears rumors of a Saiyan who defeated Frieza—and suddenly appears before Goku.<br> Targeted by Beerus, the strongest being in the universe, Earth is in grave danger. Thus begins an earth-shattering cosmic battle between the God of Destruction and Goku and his alliesa—a conflict that will shake the entire universe. <br><br> (Source: Official Site) <br><br> <i>Note: “Enhanced” edition of Dragon Ball Super, featuring a large volume of newly added and redrawn cuts, a reconstructed narrative, and updated visuals for a more immersive and faithful representation of Akira Toriyama’s original manga.</i>",
     "coverImage": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx206814-PVVzRbf1IQpe.jpg",
     "color": "#e48643"
-  },
-  {
-    "anilistId": 185756,
-    "title": "転生貴族、鑑定スキルで成り上がる 第3期",
-    "titleRomaji": "Tensei Kizoku, Kantei Skill de Nariagaru 3rd Season",
-    "titleEnglish": "As a Reincarnated Aristocrat, I'll Use My Appraisal Skill to Rise in the World Season 3",
-    "startDate": "2026-9-28",
-    "season": "2026 FALL",
-    "episodes": 12,
-    "genres": [
-      "Adventure",
-      "Fantasy"
-    ],
-    "sourceUrl": "https://anilist.co/anime/185756",
-    "dataSource": "AniList",
-    "description": "The third season of <i>Tensei Kizoku, Kantei Skill de Nariagaru</i>. <br><br> <i>Note: On September 4, 2026, it was announced that GeyeG Pictures would take over the production from studio MOTHER while keeping the same staff.</i>",
-    "coverImage": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx185756-xPCl0RyQ7fXD.jpg",
-    "color": "#d6f1c9"
   },
   {
     "anilistId": 202250,
@@ -286,6 +286,24 @@ window.animeCandidates = [
     "color": "#bbe45d"
   },
   {
+    "anilistId": 205896,
+    "title": "信者ゼロの女神サマと始める異世界攻略",
+    "titleRomaji": "Shinja Zero no Megami-sama to Hajimeru Isekai Kouryaku",
+    "titleEnglish": "Full Clearing Another World under a Goddess with Zero Believers",
+    "startDate": "2026-10-11",
+    "season": "2026 FALL",
+    "episodes": 12,
+    "genres": [
+      "Adventure",
+      "Fantasy"
+    ],
+    "sourceUrl": "https://anilist.co/anime/205896",
+    "dataSource": "AniList",
+    "description": "RPG player Makoto Takatsuki is hurled into another world with awful skills and stats. But he soon meets a goddess named Noah, who asks him to become her 1st believer in return for blessings.<br> <br> (Source: J-Novel Club)",
+    "coverImage": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx205896-ElrV8oVAsuax.jpg",
+    "color": "#5dbbe4"
+  },
+  {
     "anilistId": 191788,
     "title": "アオアシ 第2期",
     "titleRomaji": "Aoashi 2nd Season",
@@ -303,22 +321,23 @@ window.animeCandidates = [
     "color": "#e4ae50"
   },
   {
-    "anilistId": 205896,
-    "title": "信者ゼロの女神サマと始める異世界攻略",
-    "titleRomaji": "Shinja Zero no Megami-sama to Hajimeru Isekai Kouryaku",
-    "titleEnglish": "Full Clearing Another World under a Goddess with Zero Believers",
-    "startDate": "2026-10-11",
+    "anilistId": 211778,
+    "title": "世界最強の魔女、始めました",
+    "titleRomaji": "Sekai Saikyou no Majo, Hajimemashita",
+    "titleEnglish": "The World's Strongest Witch",
+    "startDate": "2026-10-7",
     "season": "2026 FALL",
-    "episodes": null,
+    "episodes": 12,
     "genres": [
-      "Adventure",
+      "Action",
+      "Comedy",
       "Fantasy"
     ],
-    "sourceUrl": "https://anilist.co/anime/205896",
+    "sourceUrl": "https://anilist.co/anime/211778",
     "dataSource": "AniList",
-    "description": "RPG player Makoto Takatsuki is hurled into another world with awful skills and stats. But he soon meets a goddess named Noah, who asks him to become her 1st believer in return for blessings.<br> <br> (Source: J-Novel Club)",
-    "coverImage": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx205896-ElrV8oVAsuax.jpg",
-    "color": "#5dbbe4"
+    "description": "After using her SSS-Rank skill, Internet, to crush her former family’s ambitions, Lorna is free to travel the world. Her next stop is the port town of Aquas, where she hopes to see the sights and chow down on some fresh seafood. But when she arrives, the place is on the brink of destruction thanks to a certain Weekly Quest… Good thing Lorna has the gods on her side! <br><br> (Source: Crunchyroll)",
+    "coverImage": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx211778-0MXK5HqVFBYH.jpg",
+    "color": "#5dbbf1"
   },
   {
     "anilistId": 152677,
@@ -340,25 +359,6 @@ window.animeCandidates = [
     "description": "After thwarting a hijacking with beautiful, silver-haired detective Siesta, Kimihiko leads a life of globe-trotting and crime-solving—until Siesta dies. A year later, a new case will open old wounds as it threads murder, conspiracy, and his dead partner! <br><br> (Source: Crunchyroll)",
     "coverImage": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx152677-gtJbgjE94lCN.png",
     "color": ""
-  },
-  {
-    "anilistId": 211778,
-    "title": "世界最強の魔女、始めました",
-    "titleRomaji": "Sekai Saikyou no Majo, Hajimemashita",
-    "titleEnglish": "The World's Strongest Witch",
-    "startDate": "2026-10-7",
-    "season": "2026 FALL",
-    "episodes": null,
-    "genres": [
-      "Action",
-      "Comedy",
-      "Fantasy"
-    ],
-    "sourceUrl": "https://anilist.co/anime/211778",
-    "dataSource": "AniList",
-    "description": "After using her SSS-Rank skill, Internet, to crush her former family’s ambitions, Lorna is free to travel the world. Her next stop is the port town of Aquas, where she hopes to see the sights and chow down on some fresh seafood. But when she arrives, the place is on the brink of destruction thanks to a certain Weekly Quest… Good thing Lorna has the gods on her side! <br><br> (Source: Crunchyroll)",
-    "coverImage": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx211778-0MXK5HqVFBYH.jpg",
-    "color": "#5dbbf1"
   },
   {
     "anilistId": 209502,
@@ -385,7 +385,7 @@ window.animeCandidates = [
     "titleEnglish": "PSYREN",
     "startDate": "2026-10-5",
     "season": "2026 FALL",
-    "episodes": null,
+    "episodes": 10,
     "genres": [
       "Action",
       "Adventure",
